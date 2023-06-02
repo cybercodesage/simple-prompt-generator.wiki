@@ -7,7 +7,7 @@ The only requirement for running this project is Python 3.x. No additional packa
 
 ### Setting up the Project
 * Template Files: Create your template files which must be text (.txt) files containing a single-line template string. You can use multiple template files. The templates should be placed in the ./templates directory.
-* Data File: The data for replacing keywords in templates should be stored in a JSON file named _data.json located in the ./data directory.
+* Data File: The data for replacing keywords in templates should be stored in a JSON file named data.json located in the ./data directory.
 
 ### Running the Project
 You can run the project using the command python main.py. The script accepts two optional arguments:
@@ -29,7 +29,7 @@ The generated prompts are stored in a file located in the ./prompt_files/ direct
 If you have a template file with this content:
 "a painting of a valley by %artist%, trending on #art-site#, #time-of-day#"
 
-And your _data.json contains:
+And your data.json contains:
 {
     "artist": ["Brent Heighton", "Brian Donnelly", "Bridget Riley", "Diego Fazio", "Diego Rivera"],
     "art-site": ["ArtStation", "Artsy"],
