@@ -14,7 +14,7 @@ You can run the project using the command python main.py. The script accepts two
 
 * --move-generated: If this argument is used, the template files will be moved to the ./generated_templates directory after the prompts have been generated.
 * --prompt-count-multiplier: This argument specifies the multiplier for the number of prompts generated. It accepts an integer value and defaults to 1 if not specified.
-* --max_prompt_count: Maximum prompt count per output prompt file. The output files are splited if total number of prompts exceeds this number. It accepts a positive integer value and defaults to `1000` if not specified.
+* --max-prompt-count: Maximum prompt count per output prompt file. The output files are splited if total number of prompts exceeds this number. It accepts a positive integer value and defaults to `1000` if not specified.
 
 ## Understanding the Project
 ### Keywords
